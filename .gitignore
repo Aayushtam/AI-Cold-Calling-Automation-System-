@@ -8,3 +8,5 @@ node_modules/
 dist/
 build/
 .vercel/
+VERCEL_DEPLOY.md
+DEPLOYMENT_READY.md
